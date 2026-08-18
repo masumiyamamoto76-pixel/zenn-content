@@ -3,7 +3,7 @@ title: "毎朝、無人でレポートが届く——Windowsタスクスケジ�
 emoji: "⏰"
 type: "tech"
 topics: ["python", "windows", "自動化", "タスクスケジューラ", "運用"]
-published: false
+published: true
 ---
 
 こんな事故を見たこと、ありませんか。
